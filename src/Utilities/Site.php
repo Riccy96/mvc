@@ -19,6 +19,7 @@ class Site
         }
         if (isset($_GET["page"])) {
             $pageRequest = str_replace(array("_", "-", "."), "\\", $_GET["page"]);
+            $pageRequest = implode("\\", array_map("ucfirst", explode("\\", strtolower($pageRequest))));
         }
         Context::setArrayToContext($_GET);
         Context::setContext("request_uri", $_SERVER["REQUEST_URI"]);

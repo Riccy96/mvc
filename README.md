@@ -50,3 +50,9 @@ SimplePHP_MVC_OOP
 ├── parameters.env                          Archivo de configuración de variables de entorno.
 └── README.md                               Archivo de documentación.
 ```
+
+## Evidencia de despliegue local
+
+- URL del repositorio utilizado para la clonación en esta práctica: `file:///workspace/mvc`.
+- Carpeta de servidor web usada: `/workspace/www/mvc`.
+- Ruta cargada en navegador: `http://127.0.0.1:8080/index.php?page=index`.
